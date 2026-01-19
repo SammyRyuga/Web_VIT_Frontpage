@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment</title>
+    <style>
+        /* Reset default margin and padding for all elements */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* Basic styling for the body */
+        body{
+            font-size: 20px;
+            overflow-x: hidden; /* Prevents horizontal scrolling */
+        }
+        /* Navigation bar styling */
+        nav{
+            background-color: #233d4d;
+            height: 80px;
+            display: flex; /* Align items in a row */
+            gap: 10px;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky; /* Makes navbar stick to top */
+            top: 0;
+            z-index: 100;
+        }
+        /* Navigation list */
+        nav ol{
+            display: flex;
+        }
+        nav li{
+            list-style-type: none; /* Remove default list style */
+            padding: 10px;
+        }
+        /* Navigation links */
+        nav a{
+            color: white;
+            text-decoration: none;
+            padding-top:10px ;
+        }
+        /* Hover effect on nav items */
+        nav li:hover{
+            cursor: pointer;
+            text-decoration: underline white;
+        }
+        /* Logo image in navbar */
+        nav img{
+            height: 50px;
+            margin: 20px;
+        }
+        /* heading section */
+        #heading{
+            display: flex;
+            position: relative;
+            height: 50vh; /* Half of the viewport height */
+            background: url("vit.png");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            justify-content: center;
+            align-items: center;
+        }
+        /* Dark overlay on background image */
+        #heading::before{
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.75);
+        }
+        /* Heading text styling */
+        #heading h1{
+            position: relative;
+            z-index: 1; /* Keeps text above overlay */
+            transform: translateY(-50%);
+            font-size: 48px;
+        }
+        /* Card layout for sections */
+        .card{
+            padding: 30px;
+            font-size: 18px;
+        }
+        /* Main section heading */
+        .main h1{
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+        /* Paragraph content */
+        .content{
+            text-align: justify;
+        }
+        /* Button container */
+        .btn{
+            display: flex;
+            justify-content: flex-end;
+        }
+        /* Button styling */
+        .btn button{
+            background-color: #233d4d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            width: 200px;
+            padding: 10px;
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 20px;
+            margin-left: auto;
+        }
+        /* Hover effect on button */
+        .btn button:hover{
+            transform: translateY(-5px);
+            box-shadow: 0px 2px 5px black;
+        }
+        /* Second section styling */
+        .second{
+            display: flex;
+            gap: 40px;
+            background-color: #233d4d;
+            color: white;
+            justify-content: center;
+            align-items: center;
+        }
+        /* Image inside history section */
+        .second img{
+            height: 300px;
+            width: 700px;
+            margin-left: 30px;
+        }
+        /* Footer styling */
+        .footer{
+            display: flex;
+            padding: 10px;
+            justify-content: center; 
+            width: 100vw;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <img src="vitlogo.png" alt="VIT Logo">
+        <ol>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#Courses">Courses</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ol>
+    </nav>
+    <!-- Header section with background image -->
+    <div class="header">
+        <header id="heading">
+            <h1>VELLORE INSTITUTE OF TECHNOLOGY</h1>
+        </header>
+    </div>
+    <!-- Main content -->
+    <div class="main">
+        <!-- About section -->
+        <section class="card">
+            <h1>ABOUT VIT</h1>
+            <p class="content">
+                Vellore Institute of Technology (VIT), established in 1984 as Vellore Engineering College, has evolved into a premier private research university and a designated Institution of Eminence by the Government of India. For 2026, it holds a significant global presence, ranked #691 in the QS World University Rankings and consistently placing among the top 15 engineering institutions in India. The 372-acre eco-friendly campus in Vellore is a hub of academic innovation, home to over 58,000 students from 60 countries and 2,900 faculty members. Its academic framework is distinguished by the Fully Flexible Credit System (FFCS), which allows students to customize their learning by choosing their own courses, faculty, and class schedules. Beyond its 260+ diverse UG and PG programs, VIT is renowned for its record-breaking placement outcomes, recently securing a highest CTC of ₹1.02 crore and frequently entering the Limca Book of Records for the highest number of campus recruitment offers. The campus experience is further enriched by state-of-the-art infrastructure, including high-tech smart classrooms, specialized research centers, and a vast central library, alongside a vibrant culture of over 100 student clubs and international festivals like Riviera. With an A++ NAAC accreditation and prestigious international benchmarks from ABET, VIT remains a top destination for aspiring engineers and researchers looking for a globally oriented education.   
+            </p>
+            <!-- Explore button -->
+            <div class="btn">
+                <button>Explore More</button>
+            </div>
+        </section>
+        <!-- History section -->
+        <section class="card second">
+            <div>
+                <h1>HISTORY</h1>
+                <p class="content">
+                    It was established under Section 3 of the University Grants Commission (UGC) Act, 1956, and was founded in 1984 as a self-financing institution called the Vellore Engineering College. The Union Ministry of Human Resources Development conferred University status on Vellore Engineering College in 2001. The University is headed by its founder and Chancellor, Dr. G. Viswanathan, a former Parliamentarian and Minister in the Tamil Nadu Government. In recognition of his service to India in offering world class education, he was conferred an honorary doctorate by the West Virginia University, USA. Mr.Sankar Viswanathan, Dr.Sekar Viswanathan and Dr.G.V. Selvam are the Vice-Presidents; Dr. V. S. Kanchana Bhaaskaran is the Vice-Chancellor and Dr. Partha Sharathi Mallick is the Pro-Vice Chancellor.
+                </p>
+            </div>
+            <!-- Campus image -->
+            <img src="vituni.png" alt="Vellore Institute of Technology">
+        </section>
+    </div>
+    <!-- Footer -->
+    <div class="footer">
+        <footer>
+            &copy; Made by Samanyu Pattanayak <br>
+            24BCE0530
+        </footer>
+    </div>
+
+</body>
+</html>
